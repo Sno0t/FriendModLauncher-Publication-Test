@@ -1,0 +1,96 @@
+{
+  "catalog": {
+    "schemaVersion": 2,
+    "title": "Synthetic integration fixture",
+    "generatedAtUtc": "2026-12-18T14:37:33+00:00",
+    "tcli": {
+      "releaseApiUrl": "https://api.github.com/repos/thunderstore-io/thunderstore-cli/releases?per_page=10",
+      "directDownloadUrl": "",
+      "assetRegex": "(?i)(win|windows).*(x64|amd64).*\\.zip$|(?i)(x64|amd64).*(win|windows).*\\.zip$"
+    },
+    "launcher": {
+      "enabled": false,
+      "latestVersion": "",
+      "downloadUrl": "",
+      "sha256": ""
+    },
+    "games": [
+      {
+        "id": "fixture",
+        "displayName": "Fixture only",
+        "description": "",
+        "thunderstoreId": "",
+        "tcliImportId": "",
+        "tcliIdentifier": "",
+        "tcliDisplayName": "",
+        "steamAppId": 2147483647,
+        "profileName": "Friends",
+        "revision": "1",
+        "executableRelativePath": "",
+        "configArchive": "",
+        "configSha256": "",
+        "mods": [],
+        "manualMods": [
+          {
+            "external": {
+              "formatVersion": 1,
+              "id": "SyntheticFixture",
+              "name": "Synthetic fixture",
+              "version": "1.0.0",
+              "description": "",
+              "steamAppId": 2147483647,
+              "gameExecutable": "FixtureGame.exe",
+              "dependency": {
+                "kind": "ue4ss",
+                "version": "fixture",
+                "url": "https://raw.githubusercontent.com/Sno0t/FriendModLauncher-Publication-Test/refs/heads/assets-2f68330e30/runtime.zip",
+                "sha256": "efad08cf20ed93e0faec88fafc09b6e98dab6e21a905eac0ed7aaafbe5177f46",
+                "archivePrefix": ""
+              },
+              "settings": [
+                {
+                  "id": "value",
+                  "label": "Example",
+                  "file": "value.txt",
+                  "min": 1,
+                  "max": 10,
+                  "default": 5
+                }
+              ]
+            },
+            "id": "SyntheticFixture",
+            "name": "Synthetic fixture",
+            "asset": "https://raw.githubusercontent.com/Sno0t/FriendModLauncher-Publication-Test/refs/heads/assets-2f68330e30/fixture.fmlmod",
+            "sha256": "067b9b2ef209e2229121e1c3a1b2295b22dfe4a12feeffa3f93fd548f4bd6c4a",
+            "targetDirectory": "BepInEx/plugins",
+            "fileName": "SyntheticFixture.fmlmod",
+            "isZip": true,
+            "profileLayout": false,
+            "autoLayout": false,
+            "dependencies": [],
+            "enabled": true,
+            "scope": "All"
+          }
+        ]
+      },
+      {
+        "id": "config-fixture",
+        "displayName": "Config fixture",
+        "description": "",
+        "thunderstoreId": "",
+        "tcliImportId": "",
+        "tcliIdentifier": "",
+        "tcliDisplayName": "",
+        "steamAppId": 2147483646,
+        "profileName": "Friends",
+        "revision": "1",
+        "executableRelativePath": "",
+        "configArchive": "https://raw.githubusercontent.com/Sno0t/FriendModLauncher-Publication-Test/refs/heads/assets-2f68330e30/fixture-config.zip",
+        "configSha256": "8f484d4a9c05d2d5df59e09d6fa7627056605631146746c53b6970351ac4eac7",
+        "mods": [],
+        "manualMods": []
+      }
+    ]
+  },
+  "assets": {}
+}
