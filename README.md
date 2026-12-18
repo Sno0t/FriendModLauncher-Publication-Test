@@ -1,0 +1,1 @@
+Synthetic integration test only. No real group data or executable mod code.
